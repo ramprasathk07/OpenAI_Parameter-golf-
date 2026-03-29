@@ -74,7 +74,8 @@ docs/_build/
 # PyBuilder
 .pybuilder/
 target/
-
+final_model.int8.ptz
+final_model.pt
 # Jupyter Notebook
 .ipynb_checkpoints
 
